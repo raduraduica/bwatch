@@ -1,0 +1,6 @@
+#include "../../Flutter/Flutter-Release.xcconfig"
+#include "Warnings.xcconfig"
+
+// Build for Apple silicon only: a universal build trips an architecture-order
+// check in flutter assemble with this Xcode version.
+ARCHS = arm64
